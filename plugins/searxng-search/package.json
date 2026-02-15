@@ -1,0 +1,9 @@
+{
+  "name": "searxng-search-plugin",
+  "version": "1.0.0",
+  "description": "SearXNG search plugin for OpenClaw",
+  "main": "index.js",
+  "dependencies": {
+    "axios": "^1.6.0"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "searxng-search",
+  "version": "1.0.0",
+  "description": "Local SearXNG search engine - Free and Private",
+  "tools": ["web_search"]
+}

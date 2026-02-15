@@ -1,0 +1,39 @@
+{
+  "name": "@m1heng-clawd/preprocessor",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "OpenClaw System Preprocessor plugin - Typo correction, task analysis, asking avoidance",
+  "license": "MIT",
+  "files": [
+    "index.ts",
+    "src",
+    "dist",
+    "openclaw.plugin.json"
+  ],
+  "keywords": [
+    "openclaw",
+    "preprocessor",
+    "typo",
+    "chinese",
+    "nlp"
+  ],
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "install": {
+      "npmSpec": "@m1heng-clawd/preprocessor",
+      "localPath": ".",
+      "defaultChoice": "npm"
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.10",
+    "openclaw": "2026.1.29",
+    "tsx": "^4.21.0",
+    "typescript": "^5.7.0"
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.1.29"
+  }
+}

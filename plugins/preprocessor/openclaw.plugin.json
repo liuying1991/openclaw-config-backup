@@ -1,0 +1,9 @@
+{
+  "id": "preprocessor",
+  "tools": ["preprocess_input", "execute_with_defaults"],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}

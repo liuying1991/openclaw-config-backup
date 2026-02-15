@@ -1,0 +1,40 @@
+# 敏感凭证目录
+credentials/
+
+# 密钥文件
+*.key
+*.pem
+*.token
+
+# 插件中的敏感文件
+plugins/**/credentials.json
+plugins/**/secrets.json
+
+# 浏览器数据
+browser/
+
+# 会话数据
+agents/*/sessions/
+
+# 设备认证
+identity/
+
+# Node modules
+node_modules/
+
+# 临时文件
+*.tmp
+*.temp
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 缓存
+.cache/
+*.cache/
+
+# 打包文件
+*.zip
+*.tar.gz

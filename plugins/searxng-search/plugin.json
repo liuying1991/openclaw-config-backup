@@ -1,0 +1,12 @@
+{
+  "name": "searxng-search",
+  "version": "1.0.0",
+  "description": "Local SearXNG search engine - Free and Private",
+  "enabled": true,
+  "baseUrl": "http://172.27.171.188:8080",
+  "defaultOptions": {
+    "language": "zh-CN",
+    "engines": "bing,baidu",
+    "format": "json"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "lastTouchedVersion": "2026.2.13",
+    "lastTouchedAt": "2026-02-14T14:07:28.896Z"
+  },
+  "wizard": {
+    "lastRunAt": "2026-02-14T09:55:33.792Z",
+    "lastRunVersion": "2026.2.13",
+    "lastRunCommand": "doctor",
+    "lastRunMode": "local"
+  },
+  "models": {
+    "providers": {
+      "ollama": {
+        "baseUrl": "http://127.0.0.1:11434/v1",
+        "apiKey": "ollama-local",
+        "api": "openai-completions",
+        "models": [
+          {
+            "id": "glm-4.6:cloud",
+            "name": "glm-4.6:cloud",
+            "reasoning": true,
+            "input": ["text"],
+            "cost": {"input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0},
+            "contextWindow": 128000,
+            "maxTokens": 8192
+          },
+          {
+            "id": "gpt-oss:120b-cloud",
+            "name": "gpt-oss:120b-cloud",
+            "reasoning": true,
+            "input": ["text"],
+            "cost": {"input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0},
+            "contextWindow": 128000,
+            "maxTokens": 8192
+          },
+          {
+            "id": "glm-4.7-flash:q4_K_M",
+            "name": "glm-4.7-flash:q4_K_M",
+            "reasoning": false,
+            "input": ["text"],
+            "cost": {"input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0},
+            "contextWindow": 204800,
+            "maxTokens": 8192
+          }
+        ]
+      }
+    }
+  },
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "ollama/gpt-oss:120b-cloud"
+      },
+      "workspace": "C:\\Users\\Administrator.WIN-15VSDGCVDE6\\.openclaw\\workspace",
+      "maxConcurrent": 4,
+      "subagents": {
+        "maxConcurrent": 8
+      },
+      "sandbox": {
+        "mode": "off"
+      }
+    }
+  },
+  "messages": {
+    "ackReactionScope": "group-mentions"
+  },
+  "commands": {
+    "native": "auto",
+    "nativeSkills": "auto",
+    "restart": true
+  },
+  "hooks": {
+    "internal": {
+      "enabled": true,
+      "entries": {
+        "boot-md": {"enabled": true},
+        "command-logger": {"enabled": true},
+        "session-memory": {"enabled": true}
+      }
+    }
+  },
+  "channels": {
+    "feishu": {
+      "allowedGroups": [],
+      "allowedUsers": [],
+      "appId": "cli_a90aa73d75bb1cb1",
+      "appSecret": "[REMOVED - SENSITIVE]",
+      "connectionMode": "websocket",
+      "enabled": true,
+      "region": "china",
+      "requireMention": true
+    }
+  },
+  "gateway": {
+    "port": 18789,
+    "mode": "local",
+    "bind": "loopback",
+    "auth": {
+      "mode": "token",
+      "token": "[REMOVED - SENSITIVE]"
+    },
+    "tailscale": {
+      "mode": "off",
+      "resetOnExit": false
+    }
+  },
+  "skills": {
+    "install": {
+      "nodeManager": "npm"
+    }
+  },
+  "plugins": {
+    "load": {
+      "paths": ["~/.openclaw/extensions"]
+    },
+    "entries": {
+      "feishu": {"enabled": true},
+      "preprocessor": {"enabled": true}
+    }
+  }
+}
